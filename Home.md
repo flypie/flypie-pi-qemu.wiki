@@ -15,6 +15,8 @@ First set up the run command like so
 
 C:\cygwin64\home\John-Bradley\qemu-main\bin\debug\x86_64-w64-mingw64\arm-softmmu\qemu-system-arm.exe -machine raspi2 -smp 1 -bios C:\cygwin64\home\John-Bradley\circle\sample\03-screentext\kernel7.img -usbdevice keyboard -s -S
 
+You may need to set the working directory to the QEMU directory.
+
 Then attach debugger.
 
 selecting 
