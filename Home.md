@@ -20,8 +20,11 @@ Then attach debugger.
 selecting 
 
 Debugger: gdbserver
+
 Target: remote tcp::1234
+
 Project: 03-screentext
+
 
 
 
