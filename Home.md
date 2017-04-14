@@ -9,7 +9,7 @@ Some of my tools for build and running have crept in as well. If you want to bui
 
 The shell scripts are setup to build for 64bit windows.
 
-One of the objectives was to mange seamless development of low level code in an IDE. I have managed this with Netbeans. It not quite as smooth as I would like but the it works.
+One of the objectives was to mange seamless development of low level code in an IDE. I have managed this with Netbeans. It is not quite as smooth as I would like but it works.
 
 First set up the run command like so
 
