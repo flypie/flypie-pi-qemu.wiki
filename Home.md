@@ -27,6 +27,6 @@ Target: remote tcp::1234
 
 Project: 03-screentext
 
-
+A video of a demo running a modified version of Circle's GPIO demo, to show output and inpu.t https://www.youtube.com/watch?v=qGhURwTTUSA&feature=youtu.be First 1/4 of IO set to Output Next 1/4 to input and the rest ignored the Flash at 47 is the onboard LED.
 
 
