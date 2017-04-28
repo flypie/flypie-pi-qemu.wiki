@@ -27,6 +27,10 @@ Target: remote tcp::1234
 
 Project: 03-screentext
 
-A video of a demo running a modified version of Circle's GPIO demo, to show output and inpu.t https://www.youtube.com/watch?v=qGhURwTTUSA&feature=youtu.be First 1/4 of IO set to Output Next 1/4 to input and the rest ignored the Flash at 47 is the onboard LED.
+A video of a demo running a modified version of Circle's GPIO demo, to show output and input https://www.youtube.com/watch?v=qGhURwTTUSA&feature=youtu.be 
 
+Firsty, I run the DummyPanel, then start QEMU with the SimpleGPIO app, it pauses to see if I want connect debug. In this case I don't so I unpause. The initial connection is made before the pause as part of QEMUs internal setup of the PI emulator. If the Panel is not running there is no problem but also no I/O. If QEMU is stopped the connection breaks and will be remade if QEMU is restarted.
 
+The First 1/4 of IO set to Output Next 1/4 to input and the rest ignored the Flash at 47 is the onboard LED.
+
+The Quality of the code in GDummyPanel.cc is about -1.
