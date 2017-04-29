@@ -33,4 +33,4 @@ Firsty, I run the DummyPanel, then start QEMU with the SimpleGPIO app, it pauses
 
 The First 1/4 of IO set to Output Next 1/4 to input and the rest ignored the Flash at 47 is the onboard LED.
 
-The Quality of the code in GDummyPanel.cc is about -1.
+The Quality of the code in GDummyPanel.cc is about -1. See https://github.com/flypie/GDummyPanel
